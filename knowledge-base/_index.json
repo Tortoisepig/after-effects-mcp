@@ -1,7 +1,7 @@
 [
   {
     "category": "after-effects-automation",
-    "description": "After Effects ExtendScript 排版自動化、文字分行樣式控制與 IPC Bridge 溝通最佳實踐",
+    "description": "After Effects ExtendScript 排版自動化、文字分行樣式控制、同名 Precomp 隔離、Expression 批次連結與 IPC Bridge 溝通最佳實踐",
     "keywords": [
       "after-effects",
       "extendscript",
@@ -12,7 +12,13 @@
       "scale",
       "mcp-bridge",
       "ipc",
-      "undo-group"
+      "undo-group",
+      "comp-id",
+      "precomp",
+      "expression",
+      "source-rect-at-time",
+      "run-script",
+      "save-frame-to-png"
     ]
   }
 ]
