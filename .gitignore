@@ -68,3 +68,6 @@ CLAUDE.md
 settings.local.json
 
 .agents/
+
+# Temporary scripts
+scripts/
